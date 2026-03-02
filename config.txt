@@ -1,0 +1,10 @@
+initial_servers=10
+max_cycles=10000
+min_queue_factor=50
+max_queue_factor=80
+cooldown=100
+min_processing_time=5
+max_processing_time=50
+request_probability=0.35
+# Blocked ranges: 192.168.0.0/16
+blocked_range=192.168
